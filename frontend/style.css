@@ -1,0 +1,351 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fffaf7;
+    color: #443b38;
+}
+
+/* Navbar */
+
+.navbar {
+    background-color: #ffffff;
+    padding: 20px 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f0e4df;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo h2 {
+    color: #714c46;
+    font-size: 23px;
+}
+
+.logo-icon {
+    font-size: 28px;
+    color: #d78378;
+    border: 2px solid #d78378;
+    padding: 0px 8px;
+    border-radius: 6px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav button {
+    background: none;
+    border: none;
+    padding: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    color: #6b5b56;
+}
+
+.nav-btn.active {
+    color: #b9685e;
+    border-bottom: 3px solid #d78378;
+    font-weight: bold;
+}
+
+.clear-btn {
+    color: #c75d59;
+}
+
+/* Main Container */
+
+.container {
+    width: 95%;
+    margin: 30px auto;
+}
+
+/* Statistics */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    padding: 28px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    border: 1px solid #f0e3dc;
+}
+
+.stat-card p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+}
+
+.all-card {
+    background-color: #fff0eb;
+}
+
+.pending-card {
+    background-color: #fff8e9;
+}
+
+.completed-card {
+    background-color: #eef8ef;
+}
+
+.stat-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: white;
+    background-color: #d78378;
+}
+
+.pending-card .stat-icon {
+    background-color: #e9a83e;
+}
+
+.completed-card .stat-icon {
+    background-color: #50a878;
+}
+
+/* Section Boxes */
+
+.section-box {
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #f0e3dc;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.section-box h3 {
+    color: #a65f56;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+/* Task Form */
+
+#taskForm {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr 1fr auto;
+    gap: 15px;
+}
+
+input, select {
+    padding: 14px;
+    border: 1px solid #dfd4cf;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    background-color: white;
+    color: #443b38;
+    min-width: 0;
+}
+
+input:focus, select:focus {
+    border-color: #d78378;
+}
+
+.add-btn {
+    background-color: #c9796e;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background-color: #ad6258;
+}
+
+/* Tasks Table */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+thead {
+    background-color: #f7eeea;
+}
+
+th, td {
+    padding: 17px 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee4df;
+}
+
+th {
+    color: #55433e;
+}
+
+td {
+    font-size: 14px;
+}
+
+.category, .priority, .status {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+/* Category Colors */
+
+.Work {
+    background-color: #fff0eb;
+    color: #ad6258;
+}
+
+.Study {
+    background-color: #f1eaff;
+    color: #7957ae;
+}
+
+.Health {
+    background-color: #e9f7ed;
+    color: #388653;
+}
+
+.Personal {
+    background-color: #fff5df;
+    color: #b58430;
+}
+
+/* Priority Colors */
+
+.High {
+    background-color: #ffe7e5;
+    color: #c34e48;
+}
+
+.Medium {
+    background-color: #fff0df;
+    color: #c47a32;
+}
+
+.Low {
+    background-color: #e7f7eb;
+    color: #368653;
+}
+
+/* Status Colors */
+
+.Pending {
+    background-color: #fff3d9;
+    color: #b8862e;
+}
+
+.Completed {
+    background-color: #e5f6e9;
+    color: #388653;
+}
+
+/* Action Buttons */
+
+.action-btn {
+    padding: 9px 13px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    margin: 2px;
+}
+
+.edit-btn {
+    background-color: #c9796e;
+}
+
+.delete-btn {
+    background-color: #d85c5c;
+}
+
+.complete-btn {
+    background-color: #55a477;
+}
+
+.action-btn:hover {
+    opacity: 0.8;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #f0e3dc;
+    color: #806f69;
+    background-color: white;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    #taskForm {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    #taskForm {
+        grid-template-columns: 1fr;
+    }
+
+    .section-box {
+        padding: 15px;
+    }
+
+}

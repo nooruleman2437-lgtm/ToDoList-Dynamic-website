@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">✓</span>
+            <h2>My To-Do List</h2>
+        </div>
+
+        <nav>
+            <button class="nav-btn active" data-filter="all">All Tasks</button>
+            <button class="nav-btn" data-filter="pending">Pending</button>
+            <button class="nav-btn" data-filter="completed">Completed</button>
+            <button id="clearCompleted" class="clear-btn">
+                Clear Completed
+            </button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Dashboard Cards -->
+
+        <section class="stats">
+
+            <div class="stat-card all-card">
+                <div class="stat-icon">☷</div>
+                <div>
+                    <p>All Tasks</p>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card pending-card">
+                <div class="stat-icon">◷</div>
+                <div>
+                    <p>Pending Tasks</p>
+                    <h2 id="pendingTasks">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card completed-card">
+                <div class="stat-icon">✓</div>
+                <div>
+                    <p>Completed Tasks</p>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Add Task Form -->
+
+        <section class="section-box">
+
+            <h3>Add New Task</h3>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskTitle"
+                    placeholder="Enter task..."
+                    required
+                >
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Work">Work</option>
+                    <option value="Study">Study</option>
+                    <option value="Health">Health</option>
+                    <option value="Personal">Personal</option>
+                </select>
+
+                <input
+                    type="date"
+                    id="dueDate"
+                    required
+                >
+
+                <select id="priority" required>
+                    <option value="">Select Priority</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Tasks Table -->
+
+        <section class="section-box task-section">
+
+            <h3>Your Tasks</h3>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Task</th>
+                            <th>Category</th>
+                            <th>Due Date</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="taskList">
+                        <tr>
+                            <td colspan="7">Loading tasks...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My To-Do List. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
